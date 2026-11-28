@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="470" height="460" viewBox="0 0 470 460" version="1.1" id="svg8">
+  <g inkscape:groupmode="layer" id="Device" inkscape:label="Device">
+    <path id="top-outline" style="fill:#e6e7e3;fill-opacity:1;stroke:#bfc2bb;stroke-width:2;stroke-linejoin:round" d="M 156.36,209.33 L 157.66,201.49 L 157.01,196.58 L 159.3,184.48 L 159.3,169.44 L 161.59,165.52 L 161.26,163.55 L 159.63,160.61 L 159.63,144.91 L 162.57,140.99 L 162.24,139.68 L 159.63,135.76 L 159.63,119.73 L 161.59,117.45 L 161.59,116.14 L 158.97,111.23 L 157.66,98.48 L 158.65,97.17 L 161.26,97.17 L 162.24,96.52 L 162.24,64.47 L 162.9,60.55 L 166.17,53.03 L 169.44,49.43 L 171.4,49.43 L 172.05,45.51 L 175.65,42.24 L 184.15,36.02 L 195.6,29.16 L 207.37,23.92 L 219.79,20.0 L 222.08,20.65 L 223.06,21.96 L 223.06,27.85 L 224.05,28.83 L 240.72,28.5 L 247.26,29.16 L 247.92,28.5 L 247.92,23.27 L 249.55,20.98 L 252.17,20.65 L 256.75,21.96 L 266.88,25.89 L 276.69,30.79 L 288.14,37.98 L 295.99,43.87 L 298.6,46.49 L 299.26,50.08 L 301.22,50.41 L 304.16,54.01 L 306.45,58.26 L 308.41,65.78 L 308.41,87.69 L 307.1,136.41 L 307.43,167.8 L 309.07,189.71 L 312.99,217.51 L 313.64,225.03 L 313.64,234.19 L 311.68,241.38 L 309.39,243.67 L 309.72,250.53 L 308.41,256.42 L 305.8,263.94 L 299.58,276.04 L 290.75,288.14 L 279.96,299.59 L 272.44,305.8 L 264.92,310.05 L 257.73,312.34 L 243.34,313.97 L 221.76,313.65 L 214.56,312.67 L 209.33,311.36 L 201.16,307.43 L 192.33,300.57 L 181.54,289.12 L 173.36,278.33 L 166.49,266.23 L 164.2,260.67 L 161.59,251.52 L 161.59,243.67 L 159.3,242.03 L 157.34,235.82 L 157.01,225.68 L 158.65,211.95 L 156.68,210.64 Z" />
+    <path id="top-seam" style="fill:none;stroke:#bfc2bb;stroke-width:1.5;stroke-linecap:round" d="M 176.96,128.89 L 203.12,133.8 L 235.16,136.41 L 268.52,133.8 L 297.29,128.89" />
+    <path id="button0" style="fill:#d3d3ce;fill-opacity:1;stroke:#bfc2bb;stroke-width:1.5;stroke-linejoin:round" d="M 172.38,47.14 L 182.19,38.97 L 198.54,29.16 L 219.79,20.65 L 222.08,22.62 L 222.74,132.81 L 198.54,131.18 L 174.67,127.26 L 172.38,114.18 Z" />
+    <path id="button1" style="fill:#d3d3ce;fill-opacity:1;stroke:#bfc2bb;stroke-width:1.5;stroke-linejoin:round" d="M 248.24,20.98 L 250.86,20.65 L 272.11,28.18 L 288.46,37.33 L 297.29,46.16 L 297.29,128.89 L 272.11,130.53 L 247.59,132.49 L 247.26,25.89 Z" />
+    <rect id="button2" style="fill:#d3d3ce;fill-opacity:1;stroke:#bfc2bb;stroke-width:1.5;stroke-linejoin:round" x="224.05" y="56.95" width="21.58" height="43.49" rx="5" />
+    <rect id="button15" style="fill:#d3d3ce;fill-opacity:1;stroke:#bfc2bb;stroke-width:1.5;stroke-linejoin:round" x="227.97" y="114.83" width="13.08" height="35.97" rx="3" />
+    <path id="button16" style="fill:#d3d3ce;fill-opacity:1;stroke:#bfc2bb;stroke-width:1.5;stroke-linejoin:round" d="M 229.84,53.95 L 234.84,45.95 L 239.84,53.95 Z" />
+    <path id="button17" style="fill:#d3d3ce;fill-opacity:1;stroke:#bfc2bb;stroke-width:1.5;stroke-linejoin:round" d="M 229.84,104.13 L 234.84,111.13 L 239.84,104.13 Z" />
+    <path id="led0" style="fill:none;stroke:#babdb6;stroke-width:4;stroke-linecap:round" d="M 223.16,182.85 L 247.16,182.85" />
+    <path id="led1" style="fill:none;stroke:#babdb6;stroke-width:4;stroke-linecap:round" d="M 223.16,225.36 L 247.16,225.36" />
+    <path id="led2" style="fill:none;stroke:#babdb6;stroke-width:4;stroke-linecap:round" d="M 223.16,267.87 L 247.16,267.87" />
+    <path id="side-outline" style="fill:#e6e7e3;fill-opacity:1;stroke:#bfc2bb;stroke-width:2;stroke-linejoin:round" d="M 81.88,392.25 L 82.12,391.75 L 83.62,391.0 L 100.12,384.5 L 127.62,372.75 L 130.38,370.0 L 130.62,369.25 L 133.88,366.25 L 136.38,364.5 L 140.62,362.25 L 144.88,360.75 L 147.38,360.25 L 149.38,360.25 L 149.62,360.0 L 156.62,360.25 L 171.12,354.5 L 182.62,350.75 L 185.12,349.25 L 188.12,348.25 L 189.88,348.0 L 190.88,347.5 L 201.12,344.75 L 202.12,344.75 L 212.62,342.25 L 215.38,342.25 L 220.12,341.25 L 225.88,340.75 L 229.88,340.0 L 232.12,340.0 L 232.38,339.75 L 241.88,339.5 L 242.12,339.25 L 253.12,339.25 L 253.38,339.5 L 257.12,339.5 L 257.38,339.75 L 260.12,339.75 L 260.38,340.0 L 267.38,340.5 L 267.62,340.75 L 273.62,341.5 L 276.38,342.25 L 277.62,342.25 L 287.38,344.5 L 294.12,346.75 L 294.88,346.75 L 304.12,350.0 L 319.38,357.0 L 331.12,364.0 L 338.38,369.0 L 349.88,378.5 L 358.88,387.5 L 368.12,398.25 L 374.88,407.5 L 380.88,417.0 L 387.62,430.25 L 388.12,431.5 L 388.12,432.75 L 382.88,437.75 L 381.12,438.75 L 374.12,439.0 L 373.88,439.25 L 366.12,439.25 L 365.88,439.5 L 280.88,440.0 L 280.62,439.75 L 225.38,439.75 L 225.12,439.5 L 129.12,439.5 L 128.88,439.25 L 122.38,439.25 L 122.12,439.0 L 116.38,438.75 L 114.62,438.25 L 109.38,432.75 L 97.12,417.0 L 93.88,413.5 L 90.12,407.75 L 90.12,405.75 L 91.12,404.25 L 91.12,403.5 L 87.62,401.25 L 85.88,399.5 L 84.62,396.75 L 83.12,395.5 Z" />
+    <path id="side-cover" style="fill:none;stroke:#bfc2bb;stroke-width:1.5;stroke-linecap:round" d="M 115.88,439.0 L 109.62,387.25 L 132.12,376.0 L 164.62,363.0 L 192.12,358.5 L 227.12,356.0 L 257.12,355.0 L 277.12,357.25 L 295.88,363.5 L 306.62,374.0 L 312.88,389.75 L 315.88,408.5 L 315.62,423.5 L 314.62,439.0" />
+    <path id="side-bezel" style="fill:#d3d3ce;fill-opacity:1;stroke:#bfc2bb;stroke-width:1.5;stroke-linejoin:round" d="M 155.62,384.25 L 158.12,379.0 L 242.12,368.75 L 255.88,367.75 L 260.88,370.38 L 283.38,414.75 L 281.5,422.88 L 275.88,425.75 L 180.25,426.0 L 176.5,423.75 Z" />
+    <path id="button3" style="fill:#d3d3ce;fill-opacity:1;stroke:#bfc2bb;stroke-width:1.5;stroke-linejoin:round" d="M 173.38,412.25 L 195.25,410.75 L 203.38,423.5 L 178.38,424.5 Z" />
+    <path id="button4" style="fill:#d3d3ce;fill-opacity:1;stroke:#bfc2bb;stroke-width:1.5;stroke-linejoin:round" d="M 166.5,397.88 L 187.75,396.0 L 195.25,409.12 L 172.12,410.38 Z" />
+    <path id="button5" style="fill:#d3d3ce;fill-opacity:1;stroke:#bfc2bb;stroke-width:1.5;stroke-linejoin:round" d="M 160.25,381.62 L 178.38,379.5 L 186.12,393.75 L 163.12,395.0 Z" />
+    <path id="button6" style="fill:#d3d3ce;fill-opacity:1;stroke:#bfc2bb;stroke-width:1.5;stroke-linejoin:round" d="M 199.62,411.0 L 224.0,408.25 L 233.38,424.12 L 207.12,424.5 Z" />
+    <path id="button7" style="fill:#d3d3ce;fill-opacity:1;stroke:#bfc2bb;stroke-width:1.5;stroke-linejoin:round" d="M 190.88,395.0 L 213.38,392.0 L 222.12,405.38 L 197.75,408.5 Z" />
+    <path id="button8" style="fill:#d3d3ce;fill-opacity:1;stroke:#bfc2bb;stroke-width:1.5;stroke-linejoin:round" d="M 182.12,378.25 L 205.25,375.0 L 214.0,389.12 L 189.62,392.88 Z" />
+    <path id="button9" style="fill:#d3d3ce;fill-opacity:1;stroke:#bfc2bb;stroke-width:1.5;stroke-linejoin:round" d="M 226.5,408.25 L 250.88,406.0 L 259.62,424.12 L 235.88,424.5 Z" />
+    <path id="button10" style="fill:#d3d3ce;fill-opacity:1;stroke:#bfc2bb;stroke-width:1.5;stroke-linejoin:round" d="M 216.5,391.62 L 240.25,389.12 L 249.0,402.88 L 224.62,405.38 Z" />
+    <path id="button11" style="fill:#d3d3ce;fill-opacity:1;stroke:#bfc2bb;stroke-width:1.5;stroke-linejoin:round" d="M 207.12,374.5 L 230.25,372.0 L 239.62,386.62 L 215.25,389.5 Z" />
+    <path id="button12" style="fill:#d3d3ce;fill-opacity:1;stroke:#bfc2bb;stroke-width:1.5;stroke-linejoin:round" d="M 252.75,406.0 L 277.12,403.5 L 282.12,418.5 L 262.75,424.12 Z" />
+    <path id="button13" style="fill:#d3d3ce;fill-opacity:1;stroke:#bfc2bb;stroke-width:1.5;stroke-linejoin:round" d="M 242.12,388.5 L 265.88,386.25 L 274.0,401.62 L 251.5,403.5 Z" />
+    <path id="button14" style="fill:#d3d3ce;fill-opacity:1;stroke:#bfc2bb;stroke-width:1.5;stroke-linejoin:round" d="M 232.12,371.62 L 252.12,371.0 L 263.38,384.75 L 241.5,386.38 Z" />
+  </g>
+  <g inkscape:groupmode="layer" id="Buttons" inkscape:label="Buttons">
+    <g id="button0-path">
+      <path id="button0-line" style="fill:none;stroke:#888a85;stroke-width:1;stroke-linecap:square;stroke-linejoin:miter" d="M 200,45 L 141.36,40.5 L 0,40.5" />
+      <rect id="button0-anchor" style="fill:#2e3436;fill-opacity:1;stroke:none" x="196.5" y="41.5" width="7" height="7" />
+      <rect id="button0-leader" style="fill:#888a85;fill-opacity:1;stroke:none;text-align:end" x="0" y="40" width="1" height="1" />
+    </g>
+    <g id="button16-path">
+      <path id="button16-line" style="fill:none;stroke:#888a85;stroke-width:1;stroke-linecap:square;stroke-linejoin:miter" d="M 234.84,50.95 L 141.36,90.5 L 0,90.5" />
+      <rect id="button16-anchor" style="fill:#2e3436;fill-opacity:1;stroke:none" x="231.34" y="47.45" width="7" height="7" />
+      <rect id="button16-leader" style="fill:#888a85;fill-opacity:1;stroke:none;text-align:end" x="0" y="90" width="1" height="1" />
+    </g>
+    <g id="button2-path">
+      <path id="button2-line" style="fill:none;stroke:#888a85;stroke-width:1;stroke-linecap:square;stroke-linejoin:miter" d="M 234.84,78.69 L 141.36,140.5 L 0,140.5" />
+      <rect id="button2-anchor" style="fill:#2e3436;fill-opacity:1;stroke:none" x="231.34" y="75.19" width="7" height="7" />
+      <rect id="button2-leader" style="fill:#888a85;fill-opacity:1;stroke:none;text-align:end" x="0" y="140" width="1" height="1" />
+    </g>
+    <g id="button8-path">
+      <path id="button8-line" style="fill:none;stroke:#888a85;stroke-width:1;stroke-linecap:square;stroke-linejoin:miter" d="M 197.75,383.81 L 66.88,340.5 L 0,340.5" />
+      <rect id="button8-anchor" style="fill:#2e3436;fill-opacity:1;stroke:none" x="194.25" y="380.31" width="7" height="7" />
+      <rect id="button8-leader" style="fill:#888a85;fill-opacity:1;stroke:none;text-align:end" x="0" y="340" width="1" height="1" />
+    </g>
+    <g id="button7-path">
+      <path id="button7-line" style="fill:none;stroke:#888a85;stroke-width:1;stroke-linecap:square;stroke-linejoin:miter" d="M 206.03,400.22 L 66.88,390.5 L 0,390.5" />
+      <rect id="button7-anchor" style="fill:#2e3436;fill-opacity:1;stroke:none" x="202.53" y="396.72" width="7" height="7" />
+      <rect id="button7-leader" style="fill:#888a85;fill-opacity:1;stroke:none;text-align:end" x="0" y="390" width="1" height="1" />
+    </g>
+    <g id="button5-path">
+      <path id="button5-line" style="fill:none;stroke:#888a85;stroke-width:1;stroke-linecap:square;stroke-linejoin:miter" d="M 171.97,387.47 L 66.88,190.5 L 0,190.5" />
+      <rect id="button5-anchor" style="fill:#2e3436;fill-opacity:1;stroke:none" x="168.47" y="383.97" width="7" height="7" />
+      <rect id="button5-leader" style="fill:#888a85;fill-opacity:1;stroke:none;text-align:end" x="0" y="190" width="1" height="1" />
+    </g>
+    <g id="button4-path">
+      <path id="button4-line" style="fill:none;stroke:#888a85;stroke-width:1;stroke-linecap:square;stroke-linejoin:miter" d="M 180.41,403.35 L 66.88,240.5 L 0,240.5" />
+      <rect id="button4-anchor" style="fill:#2e3436;fill-opacity:1;stroke:none" x="176.91" y="399.85" width="7" height="7" />
+      <rect id="button4-leader" style="fill:#888a85;fill-opacity:1;stroke:none;text-align:end" x="0" y="240" width="1" height="1" />
+    </g>
+    <g id="button6-path">
+      <path id="button6-line" style="fill:none;stroke:#888a85;stroke-width:1;stroke-linecap:square;stroke-linejoin:miter" d="M 216.03,416.97 L 66.88,440.5 L 0,440.5" />
+      <rect id="button6-anchor" style="fill:#2e3436;fill-opacity:1;stroke:none" x="212.53" y="413.47" width="7" height="7" />
+      <rect id="button6-leader" style="fill:#888a85;fill-opacity:1;stroke:none;text-align:end" x="0" y="440" width="1" height="1" />
+    </g>
+    <g id="button3-path">
+      <path id="button3-line" style="fill:none;stroke:#888a85;stroke-width:1;stroke-linecap:square;stroke-linejoin:miter" d="M 187.6,417.75 L 66.88,290.5 L 0,290.5" />
+      <rect id="button3-anchor" style="fill:#2e3436;fill-opacity:1;stroke:none" x="184.1" y="414.25" width="7" height="7" />
+      <rect id="button3-leader" style="fill:#888a85;fill-opacity:1;stroke:none;text-align:end" x="0" y="290" width="1" height="1" />
+    </g>
+    <g id="button1-path">
+      <path id="button1-line" style="fill:none;stroke:#888a85;stroke-width:1;stroke-linecap:square;stroke-linejoin:miter" d="M 270,45 L 328.64,40.5 L 470,40.5" />
+      <rect id="button1-anchor" style="fill:#2e3436;fill-opacity:1;stroke:none" x="266.5" y="41.5" width="7" height="7" />
+      <rect id="button1-leader" style="fill:#888a85;fill-opacity:1;stroke:none;text-align:start" x="469" y="40" width="1" height="1" />
+    </g>
+    <g id="button15-path">
+      <path id="button15-line" style="fill:none;stroke:#888a85;stroke-width:1;stroke-linecap:square;stroke-linejoin:miter" d="M 234.51,132.81 L 328.64,140.5 L 470,140.5" />
+      <rect id="button15-anchor" style="fill:#2e3436;fill-opacity:1;stroke:none" x="231.01" y="129.31" width="7" height="7" />
+      <rect id="button15-leader" style="fill:#888a85;fill-opacity:1;stroke:none;text-align:start" x="469" y="140" width="1" height="1" />
+    </g>
+    <g id="button17-path">
+      <path id="button17-line" style="fill:none;stroke:#888a85;stroke-width:1;stroke-linecap:square;stroke-linejoin:miter" d="M 234.84,107.63 L 328.64,90.5 L 470,90.5" />
+      <rect id="button17-anchor" style="fill:#2e3436;fill-opacity:1;stroke:none" x="231.34" y="104.13" width="7" height="7" />
+      <rect id="button17-leader" style="fill:#888a85;fill-opacity:1;stroke:none;text-align:start" x="469" y="90" width="1" height="1" />
+    </g>
+    <g id="button11-path">
+      <path id="button11-line" style="fill:none;stroke:#888a85;stroke-width:1;stroke-linecap:square;stroke-linejoin:miter" d="M 223.06,380.65 L 403.12,190.5 L 470,190.5" />
+      <rect id="button11-anchor" style="fill:#2e3436;fill-opacity:1;stroke:none" x="219.56" y="377.15" width="7" height="7" />
+      <rect id="button11-leader" style="fill:#888a85;fill-opacity:1;stroke:none;text-align:start" x="469" y="190" width="1" height="1" />
+    </g>
+    <g id="button14-path">
+      <path id="button14-line" style="fill:none;stroke:#888a85;stroke-width:1;stroke-linecap:square;stroke-linejoin:miter" d="M 247.28,378.44 L 403.12,340.5 L 470,340.5" />
+      <rect id="button14-anchor" style="fill:#2e3436;fill-opacity:1;stroke:none" x="243.78" y="374.94" width="7" height="7" />
+      <rect id="button14-leader" style="fill:#888a85;fill-opacity:1;stroke:none;text-align:start" x="469" y="340" width="1" height="1" />
+    </g>
+    <g id="button10-path">
+      <path id="button10-line" style="fill:none;stroke:#888a85;stroke-width:1;stroke-linecap:square;stroke-linejoin:miter" d="M 232.59,397.25 L 403.12,240.5 L 470,240.5" />
+      <rect id="button10-anchor" style="fill:#2e3436;fill-opacity:1;stroke:none" x="229.09" y="393.75" width="7" height="7" />
+      <rect id="button10-leader" style="fill:#888a85;fill-opacity:1;stroke:none;text-align:start" x="469" y="240" width="1" height="1" />
+    </g>
+    <g id="button13-path">
+      <path id="button13-line" style="fill:none;stroke:#888a85;stroke-width:1;stroke-linecap:square;stroke-linejoin:miter" d="M 258.38,394.97 L 403.12,390.5 L 470,390.5" />
+      <rect id="button13-anchor" style="fill:#2e3436;fill-opacity:1;stroke:none" x="254.88" y="391.47" width="7" height="7" />
+      <rect id="button13-leader" style="fill:#888a85;fill-opacity:1;stroke:none;text-align:start" x="469" y="390" width="1" height="1" />
+    </g>
+    <g id="button12-path">
+      <path id="button12-line" style="fill:none;stroke:#888a85;stroke-width:1;stroke-linecap:square;stroke-linejoin:miter" d="M 268.69,413.03 L 403.12,440.5 L 470,440.5" />
+      <rect id="button12-anchor" style="fill:#2e3436;fill-opacity:1;stroke:none" x="265.19" y="409.53" width="7" height="7" />
+      <rect id="button12-leader" style="fill:#888a85;fill-opacity:1;stroke:none;text-align:start" x="469" y="440" width="1" height="1" />
+    </g>
+    <g id="button9-path">
+      <path id="button9-line" style="fill:none;stroke:#888a85;stroke-width:1;stroke-linecap:square;stroke-linejoin:miter" d="M 243.22,415.72 L 403.12,290.5 L 470,290.5" />
+      <rect id="button9-anchor" style="fill:#2e3436;fill-opacity:1;stroke:none" x="239.72" y="412.22" width="7" height="7" />
+      <rect id="button9-leader" style="fill:#888a85;fill-opacity:1;stroke:none;text-align:start" x="469" y="290" width="1" height="1" />
+    </g>
+  </g>
+  <g inkscape:groupmode="layer" id="LEDs" inkscape:label="LEDs">
+    <g id="led0-path">
+      <path id="led0-line" style="fill:none;stroke:#888a85;stroke-width:1;stroke-linecap:square;stroke-linejoin:miter" d="M 223.16,182.85 L 141.36,200.5 L 0,200.5" />
+      <rect id="led0-anchor" style="fill:#2e3436;fill-opacity:1;stroke:none" x="219.66" y="179.35" width="7" height="7" />
+      <rect id="led0-leader" style="fill:#888a85;fill-opacity:1;stroke:none;text-align:end" x="0" y="200" width="1" height="1" />
+    </g>
+    <g id="led1-path">
+      <path id="led1-line" style="fill:none;stroke:#888a85;stroke-width:1;stroke-linecap:square;stroke-linejoin:miter" d="M 247.16,225.36 L 328.64,250.5 L 470,250.5" />
+      <rect id="led1-anchor" style="fill:#2e3436;fill-opacity:1;stroke:none" x="243.66" y="221.86" width="7" height="7" />
+      <rect id="led1-leader" style="fill:#888a85;fill-opacity:1;stroke:none;text-align:start" x="469" y="250" width="1" height="1" />
+    </g>
+    <g id="led2-path">
+      <path id="led2-line" style="fill:none;stroke:#888a85;stroke-width:1;stroke-linecap:square;stroke-linejoin:miter" d="M 223.16,267.87 L 141.36,300.5 L 0,300.5" />
+      <rect id="led2-anchor" style="fill:#2e3436;fill-opacity:1;stroke:none" x="219.66" y="264.37" width="7" height="7" />
+      <rect id="led2-leader" style="fill:#888a85;fill-opacity:1;stroke:none;text-align:end" x="0" y="300" width="1" height="1" />
+    </g>
+  </g>
+</svg>
