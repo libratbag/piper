@@ -30,6 +30,12 @@ from gi.repository import Gio, GLib, GObject
 from typing import List, Optional, Tuple, Union
 
 
+# ratbagd writes to the device on the same thread that serves D-Bus, so after a
+# Commit it does not reply to anything until the write is done, which can take
+# several seconds.
+DBUS_TIMEOUT_MS = 20000
+
+
 # Deferred translations, see https://docs.python.org/3/library/gettext.html#deferred-translations
 def N_(x):
     return x
@@ -224,7 +230,7 @@ class _RatbagdDBus(GObject.GObject):
                 "org.freedesktop.DBus.Properties.Set",
                 pval,
                 Gio.DBusCallFlags.NO_AUTO_START,
-                2000,
+                DBUS_TIMEOUT_MS,
                 None,
             )
 
@@ -243,7 +249,7 @@ class _RatbagdDBus(GObject.GObject):
         val = GLib.Variant(f"({type})", value)
         try:
             res = self._proxy.call_sync(
-                method, val, Gio.DBusCallFlags.NO_AUTO_START, 2000, None
+                method, val, Gio.DBusCallFlags.NO_AUTO_START, DBUS_TIMEOUT_MS, None
             )
             if res in EXCEPTION_TABLE:
                 raise EXCEPTION_TABLE[res]
