@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="svg-ryunix-kojin-mx10" width="440" height="440" version="1.1" viewBox="0 0 440 440" xmlns="http://www.w3.org/2000/svg">
+ <g id="Device">
+  <!-- Main ambidextrous body shell (Ryunix Kojin MX10) -->
+  <path id="body" d="M 220 24 C 174 24 140 46 130 80 C 122 108 124 156 124 210 C 124 260 116 296 120 338 C 126 386 164 416 220 416 C 276 416 314 386 320 338 C 324 296 316 260 316 210 C 316 156 318 108 310 80 C 300 46 266 24 220 24 Z" style="fill:#d3d3cf;stroke:#bbbeb7;stroke-width:2"/>
+  <!-- Outer top-front side bevels -->
+  <path id="bevel-left" d="M 134 74 C 128 112 130 162 134 214" style="fill:none;stroke:#bbbeb7;stroke-width:1.5"/>
+  <path id="bevel-right" d="M 306 74 C 312 112 310 162 306 214" style="fill:none;stroke:#bbbeb7;stroke-width:1.5"/>
+  <!-- Left click (button0) -->
+  <path id="button0" d="M 218 25 C 178 26 146 46 136 78 C 130 108 131 160 135 214 C 162 206 188 202 211 201 L 211 168 C 211 165 213 163 218 163 L 218 144 C 207 143 203 139 203 132 L 203 82 C 203 75 207 71 218 70 Z" style="fill:#e6e6e4;stroke:#bbbeb7;stroke-width:1.8"/>
+  <!-- Right click (button1) -->
+  <path id="button1" d="M 222 25 C 262 26 294 46 304 78 C 310 108 309 160 305 214 C 278 206 252 202 229 201 L 229 168 C 229 165 227 163 222 163 L 222 144 C 233 143 237 139 237 132 L 237 82 C 237 75 233 71 222 70 Z" style="fill:#e6e6e4;stroke:#bbbeb7;stroke-width:1.8"/>
+  <!-- Scroll wheel well -->
+  <rect id="wheel-well" x="204" y="72" width="32" height="70" rx="7" ry="7" style="fill:#babdb6;stroke:#888a85;stroke-width:1.2"/>
+  <!-- RGB lighting zone (led0): scroll wheel light strips + rear underglow rim -->
+  <g id="led0">
+   <rect id="led-wheel-left" x="206" y="76" width="4.5" height="62" rx="2" ry="2" style="fill:#ffffff;stroke:#bbbeb7;stroke-width:0.8"/>
+   <rect id="led-wheel-right" x="229.5" y="76" width="4.5" height="62" rx="2" ry="2" style="fill:#ffffff;stroke:#bbbeb7;stroke-width:0.8"/>
+   <path id="led-rear-rim" d="M 142 362 C 158 394 186 410 220 410 C 254 410 282 394 298 362 C 284 386 254 402 220 402 C 186 402 156 386 142 362 Z" style="fill:#ffffff;stroke:#bbbeb7;stroke-width:1.2"/>
+  </g>
+  <!-- Middle click / Scroll wheel (button2) -->
+  <rect id="button2" x="211.5" y="76" width="17" height="62" rx="5" ry="5" style="fill:#e6e6e4;stroke:#bbbeb7;stroke-width:1.5"/>
+  <!-- DPI button behind scroll wheel (button5) -->
+  <rect id="button5" x="211" y="165" width="18" height="36" rx="4" ry="4" style="fill:#ffffff;stroke:#bbbeb7;stroke-width:1.5"/>
+  <!-- Front side buttons (button4): ambidextrous hardware-paired Left-Front + Right-Front -->
+  <g id="button4">
+   <path id="side-front-left" d="M 124 156 L 118 161 C 116 164 116 198 118 202 L 124 205 Z" style="fill:#ffffff;stroke:#bbbeb7;stroke-width:1.5"/>
+   <path id="side-front-right" d="M 316 156 L 322 161 C 324 164 324 198 322 202 L 316 205 Z" style="fill:#ffffff;stroke:#bbbeb7;stroke-width:1.5"/>
+  </g>
+  <!-- Rear side buttons (button3): ambidextrous hardware-paired Left-Rear + Right-Rear -->
+  <g id="button3">
+   <path id="side-back-left" d="M 124 211 L 118 214 C 116 218 116 254 118 258 L 124 262 Z" style="fill:#ffffff;stroke:#bbbeb7;stroke-width:1.5"/>
+   <path id="side-back-right" d="M 316 211 L 322 214 C 324 218 324 254 322 258 L 316 262 Z" style="fill:#ffffff;stroke:#bbbeb7;stroke-width:1.5"/>
+  </g>
+ </g>
+ <g id="Buttons">
+  <g id="button0-path">
+   <path id="p-button0" d="M 1 76 H 170" style="fill:none;stroke:#888a85;stroke-width:1;stroke-linecap:square"/>
+   <rect id="r-button0" x="166.5" y="72.5" width="7" height="7" style="fill:#2e3436"/>
+   <rect id="button0-leader" x="0" y="75.5" width="1" height="1" style="text-align:end;fill:#888a85;stroke:none"/>
+  </g>
+  <g id="button1-path">
+   <path id="p-button1" d="M 270 76 H 439" style="fill:none;stroke:#888a85;stroke-width:1;stroke-linecap:square"/>
+   <rect id="r-button1" x="266.5" y="72.5" width="7" height="7" style="fill:#2e3436"/>
+   <rect id="button1-leader" x="439" y="75.5" width="1" height="1" style="text-align:start;fill:#888a85;stroke:none"/>
+  </g>
+  <g id="button2-path">
+   <path id="p-button2" d="M 220 112 H 439" style="fill:none;stroke:#888a85;stroke-width:1;stroke-linecap:square"/>
+   <rect id="r-button2" x="216.5" y="108.5" width="7" height="7" style="fill:#2e3436"/>
+   <rect id="button2-leader" x="439" y="111.5" width="1" height="1" style="text-align:start;fill:#888a85;stroke:none"/>
+  </g>
+  <g id="button5-path">
+   <path id="p-button5" d="M 220 183 H 439" style="fill:none;stroke:#888a85;stroke-width:1;stroke-linecap:square"/>
+   <rect id="r-button5" x="216.5" y="179.5" width="7" height="7" style="fill:#2e3436"/>
+   <rect id="button5-leader" x="439" y="182.5" width="1" height="1" style="text-align:start;fill:#888a85;stroke:none"/>
+  </g>
+  <g id="button4-path">
+   <path id="p-button4" d="M 1 180 H 120" style="fill:none;stroke:#888a85;stroke-width:1;stroke-linecap:square"/>
+   <rect id="r-button4" x="116.5" y="176.5" width="7" height="7" style="fill:#2e3436"/>
+   <rect id="button4-leader" x="0" y="179.5" width="1" height="1" style="text-align:end;fill:#888a85;stroke:none"/>
+  </g>
+  <g id="button3-path">
+   <path id="p-button3" d="M 1 236 H 120" style="fill:none;stroke:#888a85;stroke-width:1;stroke-linecap:square"/>
+   <rect id="r-button3" x="116.5" y="232.5" width="7" height="7" style="fill:#2e3436"/>
+   <rect id="button3-leader" x="0" y="235.5" width="1" height="1" style="text-align:end;fill:#888a85;stroke:none"/>
+  </g>
+ </g>
+ <g id="LEDs">
+  <g id="led0-path">
+   <path id="p-led0" d="M 272 384 H 439" style="fill:none;stroke:#888a85;stroke-width:1;stroke-linecap:square"/>
+   <rect id="r-led0" x="268.5" y="380.5" width="7" height="7" style="fill:#2e3436"/>
+   <rect id="led0-leader" x="439" y="383.5" width="1" height="1" style="text-align:start;fill:#888a85;stroke:none"/>
+  </g>
+ </g>
+</svg>
