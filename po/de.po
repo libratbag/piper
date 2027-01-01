@@ -556,33 +556,3 @@ msgstr "Bitte ein Gerät auswählen"
 #: data/ui/Window.ui:8
 msgid "_About Piper"
 msgstr "_Über Piper"
-
-#~ msgid "org.freedesktop.Piper"
-#~ msgstr "org.freedesktop.Piper"
-
-#~ msgid "Incompatible ratbagd API version (required: {}, provided: {})"
-#~ msgstr "Inkompatible API version zu ratbagd (notwendig: {}, aktuell: {})"
-
-#~ msgid "Version: @version@"
-#~ msgstr "Version: @version@"
-
-#~ msgid "Press Escape to cancel or Return to accept."
-#~ msgstr "Drücken Sie Escape um abzubrechen oder Enter um zu akzeptieren"
-
-#~ msgid "Quit"
-#~ msgstr "Beenden"
-
-#~ msgid "Sensitivity"
-#~ msgstr "Auflösung"
-
-#~ msgid "Remove this resolution from the profile"
-#~ msgstr "Diese Auflösung vom Gerät löschen"
-
-#~ msgid "_Quit"
-#~ msgstr "_Beenden"
-
-#~ msgid "Failed to commit changes to the device"
-#~ msgstr "Das Speichern der Änderungen ist fehlgeschlagen"
-
-#~ msgid "Profile {}"
-#~ msgstr "Profil {}"
