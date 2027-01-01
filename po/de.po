@@ -2,51 +2,58 @@
 # Copyright (C) 2017 Red Hat, Inc.
 # This file is distributed under the same license as the piper package.
 # Peter Hutterer <peter.hutterer@who-t.net>, 2017.
+# Nicolai Weitkemper <kontakt@nicolaiweitkemper.de>, 2020.
+# Sebastian Hagn <contact@hagn.me>, 2027.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: piper\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2020-01-28 20:40+0100\n"
-"PO-Revision-Date: 2017-08-23 13:02+1000\n"
-"Last-Translator: Nicolai Weitkemper <kontakt@nicolaiweitkemper.de>\n"
-"Language-Team: German <>\n"
+"POT-Creation-Date: 2026-11-22 15:27+0100\n"
+"PO-Revision-Date: 2027-01-01 13:05+0100\n"
+"Last-Translator: Sebastian Hagn <contact@hagn.me>\n"
+"Language-Team: German\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Gtranslator 51.0\n"
 
-#: data/org.freedesktop.Piper.desktop.in:3
-#: data/org.freedesktop.Piper.appdata.xml.in.in:7
+#: data/org.freedesktop.Piper.desktop.in:2
+#: data/org.freedesktop.Piper.appdata.xml.in.in:10
 msgid "Piper"
 msgstr "Piper"
 
-#: data/org.freedesktop.Piper.desktop.in:4
-#: data/org.freedesktop.Piper.appdata.xml.in.in:8
+#: data/org.freedesktop.Piper.desktop.in:3
 msgid "Configurable mouse configuration utility"
 msgstr "Konfigurationsprogramm für konfigurierbare Mäuse"
 
-#. Translators: Do NOT translate or transliterate this text (this is an icon file name)!
-#: data/org.freedesktop.Piper.desktop.in:7
-msgid "org.freedesktop.Piper"
-msgstr "org.freedesktop.Piper"
-
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.freedesktop.Piper.desktop.in:12
+#: data/org.freedesktop.Piper.desktop.in:11
 msgid "gaming;configuration;mouse;mice;"
 msgstr "Spiele;Games;Konfiguration;Maus;Mäuse;"
 
-#: data/org.freedesktop.Piper.appdata.xml.in.in:10
+#: data/org.freedesktop.Piper.appdata.xml.in.in:5
+msgid "libratbag developers"
+msgstr "libratbag Entwickler"
+
+#: data/org.freedesktop.Piper.appdata.xml.in.in:11
+msgid "Gaming mouse configuration utility"
+msgstr "Konfigurationsprogramm für Gamingmäuse"
+
+#: data/org.freedesktop.Piper.appdata.xml.in.in:13
 msgid ""
 "Piper is a graphical user interface to configure gaming mice. Configuration "
 "options include changing the resolution (DPI) of the mouse, adding and "
 "removing profiles, setting LED colors and changing button behaviors."
 msgstr ""
-"Piper ist eine grafische Benutzeroberfläche zur Konfiguration von Gaming-"
-"Mäusen. Mögliche Konfigurationsoptionen sind die Auflösung der Maus (DPI), "
-"das Editieren von Profilen, LED-Farbeinstellungen und der Tastenzuweisung."
+"Piper ist eine grafische Benutzeroberfläche zur Konfiguration von "
+"Gamingmäusen. Mögliche Konfigurationsoptionen sind die Auflösung der Maus "
+"(DPI), das Editieren von Profilen, LED-Farbeinstellungen und der "
+"Tastenzuweisung."
 
-#: data/org.freedesktop.Piper.appdata.xml.in.in:16
+#: data/org.freedesktop.Piper.appdata.xml.in.in:19
 msgid ""
 "Piper requires libratbag’s ratbagd, the daemon to actually communicate with "
 "the mice. Piper is merely a front end to ratbagd, ratbagd must be installed "
@@ -57,304 +64,329 @@ msgstr ""
 "Benutzeroberfläche für ratbagd; ratbagd muss installiert sein und laufen, "
 "wenn Piper gestartet wird."
 
-#: data/org.freedesktop.Piper.appdata.xml.in.in:33
-#, fuzzy
+#: data/org.freedesktop.Piper.appdata.xml.in.in:30
 msgid "The button configuraton page"
-msgstr "Das Konfigurationsfenster öffnen"
+msgstr "Die Tastenkonfigurationsseite"
 
-#: data/org.freedesktop.Piper.appdata.xml.in.in:37
-#, fuzzy
+#: data/org.freedesktop.Piper.appdata.xml.in.in:34
 msgid "The LED configuraton page"
-msgstr "Das Konfigurationsfenster öffnen"
+msgstr "Die LED-Konfigurationsseite"
 
-#: data/org.freedesktop.Piper.appdata.xml.in.in:41
-#, fuzzy
+#: data/org.freedesktop.Piper.appdata.xml.in.in:38
 msgid "The resolution configuraton page"
-msgstr "Das Konfigurationsfenster öffnen"
+msgstr "Die Auflösungskonfigurationsseite"
 
-#. Translators: section header for mapping one button's click to another.
-#: piper/buttondialog.py:141
+#: piper/buttondialog.py:156
 msgid "Button mapping"
 msgstr "Tastenfunktion"
 
-#. Translators: section header for assigning special functions to buttons.
-#: piper/buttondialog.py:150
+#: piper/buttondialog.py:172
 msgid "Special mapping"
 msgstr "Spezialfunktion"
 
+#: piper/buttondialog.py:182 data/ui/ResolutionRow.ui:104
+msgid "Disable"
+msgstr "Deaktivieren"
+
+#: piper/buttondialog.py:182
+msgid "Other"
+msgstr "Sonstiges"
+
 #. Translators: the {} will be replaced with the button index, e.g.
 #. "Button 1 click".
-#: piper/buttondialog.py:222 piper/buttonspage.py:90
+#: piper/buttondialog.py:257 piper/buttonspage.py:105
+#, python-brace-format
 msgid "Button {} click"
 msgstr "Klick mit Taste {}"
 
-#: piper/buttonspage.py:94
+#: piper/buttonspage.py:109
+#, python-brace-format
 msgid "Macro: {}"
 msgstr "Makro: {}"
 
+#: piper/buttonspage.py:111
+#, python-brace-format
+msgid "Key: {}"
+msgstr "Taste: {}"
+
 #. Translators: the button is turned disabled, e.g. off.
-#: piper/buttonspage.py:97
+#: piper/buttonspage.py:114
 msgid "Disabled"
-msgstr "Abgeschaltet"
+msgstr "Deaktiviert"
 
 #. Translators: the button has an unknown function.
-#: piper/buttonspage.py:100 piper/ratbagd.py:665
+#: piper/buttonspage.py:117 piper/ratbagd.py:866
 msgid "Unknown"
 msgstr "Unbekannt"
 
-#: piper/buttonspage.py:108
+#: piper/buttonspage.py:131
+#, python-brace-format
 msgid "Configure button {}"
 msgstr "Taste {} konfigurieren"
 
-#: piper/mouseperspective.py:90 data/ui/ResolutionsPage.ui:209
+#: piper/mouseperspective.py:121 data/ui/ResolutionsPage.ui:78
 msgid "Resolutions"
 msgstr "Auflösungen"
 
-#: piper/mouseperspective.py:92
+#: piper/mouseperspective.py:125
 msgid "Buttons"
 msgstr "Tasten"
 
-#: piper/mouseperspective.py:94
+#: piper/mouseperspective.py:128
 msgid "LEDs"
 msgstr "LEDs"
 
-#: piper/ratbagd.py:655
+#: piper/mouseperspective.py:139
+msgid "Advanced"
+msgstr "Erweitert"
+
+#: piper/ratbagd.py:856
 msgid "Left mouse button click"
 msgstr "Klick mit linker Maustaste"
 
-#: piper/ratbagd.py:656
+#: piper/ratbagd.py:857
 msgid "Right mouse button click"
 msgstr "Klick mit rechter Maustaste"
 
-#: piper/ratbagd.py:657
+#: piper/ratbagd.py:858
 msgid "Middle mouse button click"
 msgstr "Klick mit mittlerer Maustaste"
 
-#: piper/ratbagd.py:658
+#: piper/ratbagd.py:859
 msgid "Backward"
 msgstr "Zurück"
 
-#: piper/ratbagd.py:659
+#: piper/ratbagd.py:860
 msgid "Forward"
 msgstr "Weiter"
 
-#: piper/ratbagd.py:664
+#: piper/ratbagd.py:865
 msgid "Invalid"
 msgstr "Ungültig"
 
-#: piper/ratbagd.py:666
+#: piper/ratbagd.py:867
 msgid "Doubleclick"
 msgstr "Doppelklick"
 
-#: piper/ratbagd.py:667
+#: piper/ratbagd.py:868
 msgid "Wheel Left"
 msgstr "Mausrad links"
 
-#: piper/ratbagd.py:668
+#: piper/ratbagd.py:869
 msgid "Wheel Right"
 msgstr "Mausrad rechts"
 
-#: piper/ratbagd.py:669
+#: piper/ratbagd.py:870
 msgid "Wheel Up"
 msgstr "Mausrad hinauf"
 
-#: piper/ratbagd.py:670
+#: piper/ratbagd.py:871
 msgid "Wheel Down"
 msgstr "Mausrad hinunter"
 
-#: piper/ratbagd.py:671
+#: piper/ratbagd.py:872
 msgid "Ratchet Mode"
 msgstr "Präzisionsmodus"
 
-#: piper/ratbagd.py:672
+#: piper/ratbagd.py:873
 msgid "Cycle Resolution Up"
 msgstr "Nächste Auflösung (zyklisch)"
 
-#: piper/ratbagd.py:673
+#: piper/ratbagd.py:874
 msgid "Cycle Resolution Down"
 msgstr "Vorherige Auflösung (zyklisch)"
 
-#: piper/ratbagd.py:674
+#: piper/ratbagd.py:875
 msgid "Resolution Up"
 msgstr "Nächste Auflösung"
 
-#: piper/ratbagd.py:675
+#: piper/ratbagd.py:876
 msgid "Resolution Down"
 msgstr "Vorherige Auflösung"
 
-#: piper/ratbagd.py:676
+#: piper/ratbagd.py:877
 msgid "Resolution Switch"
 msgstr "Auflösung wechseln"
 
-#: piper/ratbagd.py:677
+#: piper/ratbagd.py:878
 msgid "Default Resolution"
 msgstr "Standardauflösung"
 
-#: piper/ratbagd.py:678
+#: piper/ratbagd.py:879
 msgid "Cycle Profile Up"
 msgstr "Nächstes Profil (zyklisch)"
 
-#: piper/ratbagd.py:679
+#: piper/ratbagd.py:880
 msgid "Cycle Profile Down"
 msgstr "Vorheriges Profil (zyklisch)"
 
-#: piper/ratbagd.py:680
+#: piper/ratbagd.py:881
 msgid "Profile Up"
 msgstr "Nächstes Profil"
 
-#: piper/ratbagd.py:681
+#: piper/ratbagd.py:882
 msgid "Profile Down"
 msgstr "Vorheriges Profil"
 
-#: piper/ratbagd.py:682
+#: piper/ratbagd.py:883
 msgid "Second Mode"
 msgstr "Zweiter Modus"
 
-#: piper/ratbagd.py:683
+#: piper/ratbagd.py:884
 msgid "Battery Level"
 msgstr "Batterieladestand"
 
 #. Translators: this is used when there is no macro to preview.
-#: piper/ratbagd.py:813 data/ui/ButtonDialog.ui:106 data/ui/ButtonDialog.ui:187
+#: piper/ratbagd.py:1030 data/ui/ButtonDialog.ui:100
+#: data/ui/ButtonDialog.ui:181
 msgid "None"
 msgstr "Nicht zugewiesen"
 
 #. Translators: the LED is off.
-#: piper/ratbagd.py:895 data/ui/LedDialog.ui:395
+#: piper/ratbagd.py:1106 data/ui/LedDialog.ui:368
 msgid "Off"
 msgstr "Aus"
 
 #. Translators: the LED has a single, solid color.
-#: piper/ratbagd.py:897 data/ui/LedDialog.ui:66
+#: piper/ratbagd.py:1108 data/ui/LedDialog.ui:59
 msgid "Solid"
 msgstr "Dauerhaft"
 
 #. Translators: the LED is cycling between red, green and blue.
-#: piper/ratbagd.py:899 data/ui/LedDialog.ui:189
+#: piper/ratbagd.py:1110 data/ui/LedDialog.ui:172
 msgid "Cycle"
 msgstr "Zyklus"
 
 #. Translators: the LED's is pulsating a single color on different
 #. brightnesses.
-#: piper/ratbagd.py:902 data/ui/LedDialog.ui:355
+#: piper/ratbagd.py:1113 data/ui/LedDialog.ui:328
 msgid "Breathing"
 msgstr "Pulsierend"
 
-#: piper/window.py:54
+#: piper/window.py:48
 msgid "Cannot connect to ratbagd"
 msgstr "Verbindung mit ratbagd fehlgeschlagen"
 
-#: piper/window.py:55
-#, fuzzy
+#: piper/window.py:50
 msgid ""
 "Please make sure ratbagd is running and your user is in the required group"
 msgstr ""
 "Bitte vergewissern Sie sich, dass ratbagd läuft und der Benutzer in der "
 "benötigten Gruppe ist"
 
-#: piper/window.py:58
-msgid "Incompatible ratbagd API version (required: {}, provided: {})"
-msgstr "Inkompatible API version zu ratbagd (notwendig: {}, aktuell: {})"
-
 #: piper/window.py:59
-#, fuzzy
 msgid "Please update both piper and libratbag to the latest versions"
-msgstr "Bitte sowohl piper als auch libratbag auf die neueste Version updaten."
+msgstr ""
+"Bitte sowohl piper als auch libratbag auf die neueste Version aktualisieren"
 
-#: piper/window.py:73 piper/window.py:127
+#: piper/window.py:75 piper/window.py:143
 msgid "Cannot find any devices"
 msgstr "Es wurden keine Geräte gefunden"
 
-#: piper/window.py:74 piper/window.py:128
+#: piper/window.py:76 piper/window.py:144
 msgid "Please make sure your device is supported and plugged in"
 msgstr ""
-"Bitte vergewissern Sie sich, dass Ihr Gerät angeschlossen ist und unterstützt "
-"wird"
+"Bitte vergewissern Sie sich, dass Ihr Gerät angeschlossen ist und "
+"unterstützt wird"
 
-#: piper/window.py:86
+#: piper/window.py:91
 msgid "There are unapplied changes. Are you sure you want to quit?"
 msgstr "Es gibt ungespeicherte Änderungen. Wollen Sie wirklich beenden?"
 
-#: piper/window.py:95
+#: piper/window.py:102
 msgid "Ooops. ratbagd has disappeared"
 msgstr "Ups. ratbagd hat sich in Luft aufgelöst"
 
-#: piper/window.py:96
+#: piper/window.py:102
 msgid "Please restart Piper"
 msgstr "Bitte starten Sie Piper neu"
 
-#. The current device disconnected, which can only happen from the
-#. mouse perspective as we'd otherwise be in the welcome screen with
-#. more than one device remaining. Hence, we display the error
-#. perspective.
-#: piper/window.py:119
+#: piper/window.py:133
 msgid "Your device disconnected!"
 msgstr "Das Gerät wurde entfernt!"
 
-#: piper/window.py:120
+#: piper/window.py:134
 msgid "Please make sure your device is plugged in"
 msgstr "Bitte vergewissern Sie sich, dass Ihr Gerät angeschlossen ist"
 
-#: piper/window.py:159
+#: piper/window.py:180
 msgid "Cannot display device SVG"
 msgstr "Das SVG des Gerätes kann nicht angezeigt werden"
 
-#: piper/window.py:166
+#: piper/window.py:188
 msgid "Newer version of ratbagd required"
 msgstr "Eine neuere Version von ratbagd ist notwendig"
 
-#: piper/window.py:167
+#: piper/window.py:189
 msgid "Please update to the latest available version"
-msgstr "Bitte auf die neueste Version updaten."
+msgstr "Bitte auf die neueste Version aktualisieren"
 
-#: piper/window.py:169
+#: piper/window.py:193
 msgid "Unknown exception occurred"
 msgstr "Ein unbekannter Fehler ist aufgetreten"
 
-#: data/ui/AboutDialog.ui.in:10
-msgid "Version: @version@"
-msgstr "Version: @version@"
-
 #: data/ui/AboutDialog.ui.in:12
-#, fuzzy
 msgid "Visit Piper on GitHub"
-msgstr "Besuche Piper auf GitHub"
+msgstr "Besuchen Sie Piper auf GitHub"
 
 #: data/ui/AboutDialog.ui.in:13
 msgid "translator-credits"
-msgstr "Peter Hutterer <peter.hutterer@who-t.net>, 2017-2019"
-"\nNicolai Weitkemper <kontakt@nicolaiweitkemper.de>, 2020"
+msgstr ""
+"Peter Hutterer <peter.hutterer@who-t.net>, 2017-2019\n"
+"Nicolai Weitkemper <kontakt@nicolaiweitkemper.de>, 2020\n"
+"Sebastian Hagn <contact@hagn.me>, 2027"
 
-#: data/ui/ButtonDialog.ui:65
+#. Translators: the rate at which the device reports movement.
+#: data/ui/AdvancedPage.ui:33
+msgid "Report rate"
+msgstr "Abtastrate"
+
+#: data/ui/AdvancedPage.ui:50
+msgid "Change the profile’s report rate"
+msgstr "Die Abtastrate des Profils ändern"
+
+#: data/ui/AdvancedPage.ui:125
+msgid "Hz"
+msgstr "Hz"
+
+#: data/ui/AdvancedPage.ui:154
+msgid "Debounce time"
+msgstr "Entprellzeit"
+
+#: data/ui/AdvancedPage.ui:183 data/ui/LedDialog.ui:138
+#: data/ui/LedDialog.ui:294
+msgid "ms"
+msgstr "ms"
+
+#: data/ui/AdvancedPage.ui:212
+msgid "Angle snapping"
+msgstr "Winkelkorrektur"
+
+#: data/ui/ButtonDialog.ui:59
 msgid "Search for a button mapping"
 msgstr "Eine Tastenfunktion suchen"
 
-#: data/ui/ButtonDialog.ui:91
+#: data/ui/ButtonDialog.ui:85
 msgid "Capture a macro for this button"
 msgstr "Ein Makro für diese Taste aufnehmen"
 
-#: data/ui/ButtonDialog.ui:104
+#: data/ui/ButtonDialog.ui:98
 msgid "The currently set macro"
 msgstr "Das aktuelle Makro"
 
-#: data/ui/ButtonDialog.ui:129
+#: data/ui/ButtonDialog.ui:123
 msgid "Send keystroke"
 msgstr "Tastenkombination eingeben"
 
-#: data/ui/ButtonDialog.ui:169
+#: data/ui/ButtonDialog.ui:163
 msgid "Enter a new key sequence for the macro."
 msgstr "Bitte geben Sie eine neue Tastenkombination für das Makro ein"
 
-#: data/ui/ButtonDialog.ui:221
-msgid "Press Escape to cancel or Return to accept."
-msgstr "Drücken Sie Escape um abzubrechen oder Enter um zu akzeptieren"
-
-#: data/ui/ButtonDialog.ui:252
-#, fuzzy
+#: data/ui/ButtonDialog.ui:229
 msgid "Set the device’s handedness."
-msgstr "Gerät für Links- order Rechtshänder einstellen"
+msgstr "Die Händigkeit des Geräts einstellen."
 
-#: data/ui/ButtonDialog.ui:270
+#: data/ui/ButtonDialog.ui:247
 msgid ""
 "This allows you to swap the order of the primary mouse buttons. In left-"
 "handed mode, the physical left mouse button generates a right mouse click "
@@ -363,124 +395,112 @@ msgstr ""
 "Ändern Sie die Funktion der primären Maustasten. Im Linkshändermodus sendet "
 "die linke Maustaste einen Klick für die rechte Maustaste und umgekehrt."
 
-#: data/ui/ButtonDialog.ui:290
+#: data/ui/ButtonDialog.ui:267
 msgid "Left Handed"
 msgstr "Linkshändig"
 
-#: data/ui/ButtonDialog.ui:295
+#: data/ui/ButtonDialog.ui:272
 msgid "The left mouse button generates a left mouse click"
 msgstr "Die linke Maustaste sendet einen Klick der linken Taste"
 
-#: data/ui/ButtonDialog.ui:309
+#: data/ui/ButtonDialog.ui:286
 msgid "Right Handed"
 msgstr "Rechtshändig"
 
-#: data/ui/ButtonDialog.ui:314
+#: data/ui/ButtonDialog.ui:291
 msgid "The left mouse button generates a right mouse click"
 msgstr "Die linke Maustaste sendet einen Klick der rechten Taste"
 
-#: data/ui/ButtonDialog.ui:354 data/ui/LedDialog.ui:414
+#: data/ui/ButtonDialog.ui:331 data/ui/LedDialog.ui:394
 msgid "Cancel"
 msgstr "Abbrechen"
 
-#: data/ui/ButtonDialog.ui:356 data/ui/LedDialog.ui:418
+#: data/ui/ButtonDialog.ui:333 data/ui/LedDialog.ui:398
 msgid "Ignore any changes made"
 msgstr "Alle Änderungen verwerfen"
 
-#: data/ui/ButtonDialog.ui:362 data/ui/LedDialog.ui:430
-#: data/ui/MousePerspective.ui:132
+#: data/ui/ButtonDialog.ui:339 data/ui/LedDialog.ui:403
+#: data/ui/MousePerspective.ui:187
 msgid "Apply"
 msgstr "Zuweisen"
 
-#: data/ui/ButtonDialog.ui:365 data/ui/LedDialog.ui:435
+#: data/ui/ButtonDialog.ui:342 data/ui/LedDialog.ui:408
 msgid "Apply any changes made"
 msgstr "Alle Änderungen zuweisen"
 
-#: data/ui/ButtonDialog.ui:405
+#: data/ui/ButtonDialog.ui:382
 msgid "No button mapping found"
 msgstr "Keine Tastenfunktion gefunden"
 
-#: data/ui/ButtonDialog.ui:421
+#: data/ui/ButtonDialog.ui:398
 msgid "Try a different search"
 msgstr "Versuchen Sie eine andere Suche"
 
 #: data/ui/ErrorPerspective.ui:16
-#, fuzzy
 msgid "Here, rodent, rodent, rodent…"
 msgstr "Ja wo bist du denn, kleines Nagetier?"
 
 #: data/ui/ErrorPerspective.ui:69
-#, fuzzy
 msgid "Uh Oh! Something went wrong…"
-msgstr "Ups. Da ist etwas falschgelaufen..."
+msgstr "Ups. Da ist etwas falschgelaufen…"
 
-#: data/ui/ErrorPerspective.ui:73 data/ui/WelcomePerspective.ui:123
-msgid "Quit"
-msgstr "Beenden"
-
-#: data/ui/LedDialog.ui:58 data/ui/LedDialog.ui:209
+#: data/ui/LedDialog.ui:51 data/ui/LedDialog.ui:192
 msgid "Choose a color for the LED"
 msgstr "Eine Farbe für die LED auswählen"
 
-#: data/ui/LedDialog.ui:90 data/ui/LedDialog.ui:257
+#: data/ui/LedDialog.ui:78 data/ui/LedDialog.ui:235
 msgid "Choose a brightness for the LED"
 msgstr "Helligkeit für die LED auswählen"
 
-#: data/ui/LedDialog.ui:104 data/ui/LedDialog.ui:270
+#: data/ui/LedDialog.ui:92 data/ui/LedDialog.ui:248
 msgid "Brightness"
 msgstr "Helligkeit"
 
-#: data/ui/LedDialog.ui:135 data/ui/LedDialog.ui:301
-#, fuzzy
+#: data/ui/LedDialog.ui:120 data/ui/LedDialog.ui:276
 msgid "Choose an effect duration for the LED"
-msgstr "Effektrate für die LED auswählen"
+msgstr "Effektdauer für die LED auswählen"
 
-#: data/ui/LedDialog.ui:153 data/ui/LedDialog.ui:319
-msgid "ms"
-msgstr "ms"
-
-#: data/ui/LedDialog.ui:175 data/ui/LedDialog.ui:341
-#, fuzzy
+#: data/ui/LedDialog.ui:158 data/ui/LedDialog.ui:314
 msgid "Effect duration"
-msgstr "Effektrate"
+msgstr "Effektdauer"
 
-#: data/ui/LedDialog.ui:212
+#: data/ui/LedDialog.ui:195
 msgid "Pick a Color for the LED"
 msgstr "Eine Farbe für die LED auswählen"
 
-#: data/ui/LedDialog.ui:226
+#: data/ui/LedDialog.ui:209
 msgid "Color"
 msgstr "Farbe"
 
-#: data/ui/LedDialog.ui:380
+#: data/ui/LedDialog.ui:355
 msgid "This LED is off"
 msgstr "Diese LED ist ausgeschaltet"
 
-#: data/ui/MousePerspective.ui:44
+#: data/ui/MousePerspective.ui:43
 msgid "Something went wrong. The device has been reset to a previous state."
 msgstr ""
 "Irgendetwas ist falschgelaufen. Das Gerät wurde auf einen vorherigen Stand "
 "zurückgesetzt."
 
-#: data/ui/MousePerspective.ui:101
-msgid "Select another profile"
-msgstr "Anderes Profile auswählen"
-
-#: data/ui/MousePerspective.ui:126
-msgid "Commit the changes to the device"
-msgstr "Änderungen auf das Gerät übertragen"
-
-#: data/ui/MousePerspective.ui:170
+#: data/ui/MousePerspective.ui:116
 msgid "Click to switch to another profile"
 msgstr "Klicken Sie hier, um auf ein anderes Profil zu wechseln"
 
-#: data/ui/MousePerspective.ui:185
+#: data/ui/MousePerspective.ui:131
 msgid "Add profile"
 msgstr "Profil hinzufügen"
 
-#: data/ui/MousePerspective.ui:189
+#: data/ui/MousePerspective.ui:135
 msgid "Add a new profile to the device"
-msgstr "Profil hinzufügen"
+msgstr "Neues Profil zum Gerät hinzufügen"
+
+#: data/ui/MousePerspective.ui:163
+msgid "Select another profile"
+msgstr "Anderes Profil auswählen"
+
+#: data/ui/MousePerspective.ui:181
+msgid "Commit the changes to the device"
+msgstr "Änderungen auf das Gerät übertragen"
 
 #: data/ui/OptionButton.ui:9
 msgid "Open the configuration dialog"
@@ -491,35 +511,27 @@ msgid "Remove this profile from the device"
 msgstr "Dieses Profil vom Gerät löschen"
 
 #. Translators: this is used to indicate the active resolution.
-#: data/ui/ResolutionRow.ui:37
-msgid "Active"
-msgstr "Aktiv"
+#: data/ui/ResolutionRow.ui:46
+msgid "active"
+msgstr "aktiv"
 
-#: data/ui/ResolutionRow.ui:77
-#, fuzzy
-msgid "Set this resolution’s DPI"
-msgstr "Die Auflösung einstellen (in DPI)"
+#: data/ui/ResolutionRow.ui:78
+msgid "Set this resolution's DPI"
+msgstr "Die DPI dieser Auflösung einstellen"
 
-#. Translators: the rate at which the device reports movement.
-#: data/ui/ResolutionsPage.ui:43
-msgid "Report rate"
-msgstr "Abtastrate"
+#: data/ui/ResolutionRow.ui:110
+msgid "Disable this resolution"
+msgstr "Diese Auflösung deaktivieren"
 
-#: data/ui/ResolutionsPage.ui:60
-#, fuzzy
-msgid "Change the profile’s report rate"
-msgstr "Die Abtastrate für dieses Profil einstellen"
+#: data/ui/ResolutionRow.ui:121
+msgid "Set active"
+msgstr "Aktivieren"
 
-#: data/ui/ResolutionsPage.ui:105
-msgid "Hz"
-msgstr "Hz"
+#: data/ui/ResolutionRow.ui:126
+msgid "Set this resolution as active"
+msgstr "Diese Auflösung aktivieren"
 
-#. Translators: the sensitivity of the device's sensor.
-#: data/ui/ResolutionsPage.ui:125
-msgid "Sensitivity"
-msgstr "Auflösung"
-
-#: data/ui/ResolutionsPage.ui:174
+#: data/ui/ResolutionsPage.ui:45
 msgid "Add a new resolution to the profile"
 msgstr "Eine neue Auflösung zum Profil hinzufügen"
 
@@ -532,19 +544,36 @@ msgctxt "A subtitle under the \"Welcome\" title."
 msgid "Select a device to configure it"
 msgstr "Bitte ein Gerät zur Konfiguration auswählen"
 
-#: data/ui/WelcomePerspective.ui:89
+#: data/ui/WelcomePerspective.ui:88
 msgctxt "A tooltip over the list of devices."
 msgid "Select a device to configure it"
 msgstr "Bitte ein Gerät zur Konfiguration auswählen"
 
-#: data/ui/WelcomePerspective.ui:119
+#: data/ui/WelcomePerspective.ui:118
 msgid "Select a Device"
 msgstr "Bitte ein Gerät auswählen"
 
 #: data/ui/Window.ui:8
-#, fuzzy
 msgid "_About Piper"
-msgstr "_Info"
+msgstr "_Über Piper"
+
+#~ msgid "org.freedesktop.Piper"
+#~ msgstr "org.freedesktop.Piper"
+
+#~ msgid "Incompatible ratbagd API version (required: {}, provided: {})"
+#~ msgstr "Inkompatible API version zu ratbagd (notwendig: {}, aktuell: {})"
+
+#~ msgid "Version: @version@"
+#~ msgstr "Version: @version@"
+
+#~ msgid "Press Escape to cancel or Return to accept."
+#~ msgstr "Drücken Sie Escape um abzubrechen oder Enter um zu akzeptieren"
+
+#~ msgid "Quit"
+#~ msgstr "Beenden"
+
+#~ msgid "Sensitivity"
+#~ msgstr "Auflösung"
 
 #~ msgid "Remove this resolution from the profile"
 #~ msgstr "Diese Auflösung vom Gerät löschen"
